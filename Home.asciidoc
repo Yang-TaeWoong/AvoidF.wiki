@@ -1,0 +1,2 @@
+timehandler를 통해 1초간격으로 떨어지는 f를 교수님 모양의 캐릭터가 피하는 게임.
+android studio를 사용.
